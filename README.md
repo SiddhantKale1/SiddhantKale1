@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am Siddhant Kale, an Information Technology Engineering student passionate about building real-world software solutions.<br><br>Backend & Core Languages: Python, JavaScript, Node.js, C/C++<br>Frontend: React.js, HTML, CSS<br>Frameworks & Tools: Express.js, Flask, FastAPI<br>Databases: MongoDB, MySQL, SQLite<br>Core Areas: Full-Stack Development, REST APIs, Computer Vision (OpenCV)<br>Cloud & DevOps: AWS (Basics), Git/GitHub<br><br>I have built projects like a Hostel Bill Splitting Web App and a Face Recognition Attendance System, focusing on scalable backend systems and intuitive user interfaces.
+I am Siddhant Kale, an Information Technology Engineering student passionate about building real-world software solutions.<br><br>Backend & Core Languages: Python, JavaScript, Node.js, C/C++<br>Frontend: React.js, HTML, CSS<br>Frameworks & Tools: Express.js, Flask, FastAPI<br>Databases: MongoDB, MySQL, SQLite<br>Core Areas: Full-Stack Development, REST APIs, Computer Vision (OpenCV)<br>Cloud & DevOps: AWS (Basics), Git/GitHub<br><br>I have built projects like a Hostel Bill Splitting Web App and a Face Recognition Attendance System and a brain tumor detection system , focusing on scalable backend systems and intuitive user interfaces.
 
 
 ## 🌐 Socials:
